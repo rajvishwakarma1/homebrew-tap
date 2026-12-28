@@ -1,6 +1,6 @@
 cask "dollop" do
-  version "1.1.1"
-  sha256 "134f881c70c03d7a192ef21bd1ab88647abad855f04082722948275def755460"
+  version "1.2"
+  sha256 "bf5e813323a15acace8b333b30074a683446f2054ab21813702f54e778be8c89"
 
   url "https://github.com/rajvishwakarma1/dollop/releases/download/v#{version}/Dollop.dmg"
   name "Dollop"
